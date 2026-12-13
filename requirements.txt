@@ -1,0 +1,10 @@
+
+streamlit
+pypdf
+requests
+beautifulsoup4
+sentence-transformers
+faiss-cpu
+groq
+python-dotenv
+langchain-text-splitters
